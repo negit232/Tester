@@ -1,0 +1,2 @@
+def duzikoi():
+    print("duzkdio")
