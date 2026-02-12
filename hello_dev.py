@@ -1,2 +1,2 @@
 def duzikoi():
-    print("duzkdio")
+    print("fuhhhhhh")
